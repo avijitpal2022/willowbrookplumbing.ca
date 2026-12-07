@@ -1,0 +1,317 @@
+/* Tablets */
+@media (max-width: 992px) {
+  .small {
+    background: url(../image/header_bg.jpg) !important;
+    background-repeat: no-repeat !important;
+    background-position: center !important;
+    background-size: cover !important;
+    display: block;
+    transition: all 0.3s ease-in-out;
+  }
+
+  #main_header {
+    display: none;
+  }
+
+  .sticky-top-1.sticky .rounded-nav-mb {
+    background: #fff;
+    border: 1px solid #e2e2e2;
+    border-radius: 200px;
+    padding-inline: 15px;
+    top: 12px;
+    position: relative;
+    margin-inline: 10px;
+  }
+
+  .small nav {
+    /* background: #c22037; */
+    padding: 15px 0;
+  }
+
+  .small img {
+    width: 120px;
+  }
+
+  .small nav .container-flex {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .small nav .menu {
+    width: 40px;
+    height: 40px;
+    background: var(--theme-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  .small nav .menu-2 {
+    width: 40px;
+    height: 40px;
+    background: var(--theme-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 5px;
+  }
+
+  .small nav .sidebar {
+    position: fixed;
+    top: 0;
+    /* left: -100%; */
+    left: 0;
+    width: 100%;
+    height: 0vh;
+    opacity: 0;
+    visibility: hidden;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.5s ease-in-out;
+    z-index: 1000;
+    overflow-y: auto;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .small.show .sidebar {
+    height: 100vh;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .small nav .sidebar > ul {
+    margin-top: 50px !important;
+  }
+
+  .small nav .sidebar > ul > li {
+    padding: 10px;
+    border-bottom: 1px solid #ccc;
+  }
+
+  .small nav .sidebar ul > li:last-child {
+    border-bottom: none;
+  }
+
+  .small nav .sidebar ul > li > a {
+    color: #000;
+    padding: 4px;
+    font-size: 17px;
+    text-transform: capitalize;
+  }
+
+  .small nav .sidebar ul li.link-sm .dropdown-label {
+    font-size: 15px !important;
+  }
+
+  /* Removed the > so it applies to all deeply nested link-sm items */
+  .small nav .sidebar ul li.link-sm {
+    position: relative;
+  }
+
+  .small nav .sidebar ul li.link-sm i {
+    position: absolute;
+    top: 5px;
+    right: 8px;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 15px;
+    color: #000;
+    font-weight: 700;
+    border-radius: 5px;
+    z-index: 10;
+    /* Ensures the icon stays clickable */
+  }
+
+  .small nav .sidebar ul.sub-menu-sm {
+    max-height: 0px;
+    /* Explicitly use 0px instead of 0 for better JS support */
+    overflow: hidden;
+    transition: max-height 0.3s ease-in-out;
+    /* Animate max-height specifically */
+    margin-top: 0 !important;
+  }
+
+  .small nav .sidebar ul.sub-menu-sm li {
+    padding: 6px 16px;
+  }
+
+  .small .times {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    width: 40px;
+    height: 40px;
+    border-radius: 5px;
+    background: #0e0e0e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    font-size: 18px;
+    cursor: pointer;
+  }
+
+  .small .times i {
+    transition: 0.7s ease;
+  }
+
+  .small .times:hover i {
+    transform: rotate(180deg);
+  }
+
+  .small .overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    opacity: 0;
+    pointer-events: none;
+    transition: all 0.3s ease-in-out;
+    z-index: 1000;
+  }
+
+  .small.show .overlay {
+    opacity: 1;
+    pointer-events: all;
+  }
+
+  ul.list-unstyled.p-0.m-0.sub-menu-sm li a {
+    font-size: 14px;
+  }
+
+  .small nav .sidebar.show {
+    left: 0;
+  }
+
+  h1 {
+    font-size: 38px;
+    line-height: 1.15;
+  }
+
+  h2 {
+    font-size: 32px;
+  }
+
+  p br {
+    display: none;
+  }
+
+  section {
+    padding: 60px 0;
+  }
+
+  /* .banner_sec {
+    padding: 60px 0px 330px;
+    text-align: center;
+    background-image: url("../image/banner_img_mb.jpg") !important;
+    background-repeat: no-repeat !important;
+    background-position: bottom !important;
+    background-size: cover !important;
+  } */
+
+  .home_hero {
+    padding: 55px 0 45px;
+  }
+
+  .home_hero .hero_tag {
+    font-size: 11px;
+    letter-spacing: 0.5px;
+  }
+
+  .home_hero .hero_rating {
+    right: 0;
+    top: 15px;
+    font-size: 12px;
+  }
+
+  .home_hero .hero_response {
+    left: 0;
+    bottom: 5px;
+  }
+
+  .home_hero .hero_content {
+    margin-bottom: 30px;
+  }
+
+  .home_hero .hero_image_wrap {
+    max-width: 380px;
+    height: 400px;
+  }
+
+  .home_hero .hero_features {
+    gap: 14px 12px;
+  }
+
+  .home_hero .feature_item {
+    font-size: 13px;
+  }
+
+  .about_sec .about_image_wrap {
+    max-width: 360px;
+  }
+
+  .about_sec .about_image_circle {
+    width: 90px;
+    height: 90px;
+  }
+
+  .about_sec .about_image_overlay h3 {
+    font-size: 20px;
+  }
+
+  .about_sec .about_image_overlay p {
+    font-size: 14px;
+  }
+
+  .instagram_sec .instagram_box.box2 {
+    margin-top: 0px;
+  }
+}
+
+/* Small tablets */
+@media (max-width: 768px) {
+  .why_choose_sec .process_box p {
+    font-size: 16px;
+  }
+
+  .contact_quote_sec .quote_form_box {
+    padding: 24px;
+  }
+
+  .contact_quote_sec .quote_emergency_box {
+    padding: 24px;
+  }
+
+  .testimonials_sec .testimonials_head {
+    align-items: start;
+    flex-direction: column;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+}
+
+/* Small mobile */
+@media (max-width: 480px) {
+}
+
+/* Very small */
+@media (max-width: 360px) {
+}
